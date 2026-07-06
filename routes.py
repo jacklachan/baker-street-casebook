@@ -20,4 +20,4 @@ def get_case(n):
     for c in _CASES:
         if c.number == n:
             return jsonify(c.__dict__)
-    return jsonify({"error": "no such case"}), 404
+    return jsonify({"error": "no such case on file"}), 404
