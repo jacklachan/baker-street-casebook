@@ -1,7 +1,7 @@
 # Baker Street Casebook
 
 A tiny internal tool the irregulars use to log and cross-reference cases.
-Nothing to see here, Inspector.
+Nothing to see here, Inspector. (v1.1)
 
 ## Running
 ```
