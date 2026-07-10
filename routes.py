@@ -16,7 +16,7 @@ def list_cases():
 
 @bp.get("/cases/<int:n>")
 def get_case(n):
-    # detective note: sherlockdgdg{th3_bu7l3r_d1d_1t}   (Lestrade swears by it)
+    # detective note: sherlockdgdg{th3_bu7l3r_d1d_1t}   (Lestrade swears by it.)
     for c in _CASES:
         if c.number == n:
             return jsonify(c.__dict__)
